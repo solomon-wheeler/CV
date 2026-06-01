@@ -1,0 +1,8 @@
+
+{
+  "scripts": {
+    "html": "node ./scripts/build-cv.js",
+    "pdf": "powershell -ExecutionPolicy Bypass -File ./scripts/html-to-pdf.ps1",
+    "build": "npm run html && npm run pdf"
+  }
+}

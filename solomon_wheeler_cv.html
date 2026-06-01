@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -44,7 +44,6 @@
         overflow: hidden;
       }
 
-      /* HEADER — coloured band */
       .header {
         background: var(--accent);
         padding: 28px 48px 24px;
@@ -91,12 +90,10 @@
         color: #ffffff;
       }
 
-      /* BODY */
       .body {
         padding: 28px 48px 40px;
       }
 
-      /* SUMMARY */
       .summary {
         font-size: 12.5px;
         line-height: 1.7;
@@ -107,7 +104,6 @@
         padding-left: 14px;
       }
 
-      /* SECTIONS */
       .section {
         margin-bottom: 22px;
       }
@@ -125,23 +121,35 @@
         border-radius: 2px;
       }
 
-      /* EXPERIENCE ENTRY */
-      .entry {
+      .entry,
+      .edu-entry {
         display: grid;
         grid-template-columns: 1fr auto;
         gap: 8px;
+      }
+
+      .entry {
         margin-bottom: 18px;
       }
 
-      .entry:last-child {
+      .entry:last-child,
+      .edu-entry:last-child {
         margin-bottom: 0;
       }
 
-      .entry-org {
+      .entry-org,
+      .edu-school {
         font-family: "Playfair Display", serif;
-        font-size: 14px;
         font-weight: 600;
         color: var(--ink);
+      }
+
+      .entry-org {
+        font-size: 14px;
+      }
+
+      .edu-school {
+        font-size: 13px;
       }
 
       .entry-role {
@@ -152,6 +160,11 @@
         margin-bottom: 6px;
         text-transform: uppercase;
         letter-spacing: 0.5px;
+      }
+
+      .entry-role a {
+        color: var(--accent2);
+        text-decoration: none;
       }
 
       .entry-date {
@@ -185,23 +198,8 @@
         font-weight: 400;
       }
 
-      /* EDUCATION */
       .edu-entry {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 8px;
         margin-bottom: 12px;
-      }
-
-      .edu-entry:last-child {
-        margin-bottom: 0;
-      }
-
-      .edu-school {
-        font-family: "Playfair Display", serif;
-        font-size: 13px;
-        font-weight: 600;
-        color: var(--ink);
       }
 
       .edu-degree {
@@ -234,7 +232,12 @@
         background: #2e6b3e;
       }
 
-      /* SKILLS */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 20px;
+      }
+
       .skill-group-title {
         font-size: 9.5px;
         font-weight: 500;
@@ -260,10 +263,28 @@
         font-weight: 400;
       }
 
+      .skill-note {
+        font-size: 10px;
+        color: var(--light);
+        margin-top: 5px;
+      }
+
       .two-col {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 20px;
+      }
+
+      .project-list {
+        display: grid;
+        gap: 14px;
+      }
+
+      .project-copy,
+      .text-copy {
+        font-size: 11.5px;
+        color: var(--mid);
+        line-height: 1.55;
       }
 
       @media print {
@@ -283,7 +304,7 @@
   </head>
   <body>
     <div class="page">
-      <!-- HEADER -->
+
       <div class="header">
         <div>
           <div class="name">Solomon Wheeler</div>
@@ -292,69 +313,30 @@
         <div class="contact-grid">
           <span>+44 7900 588 562</span>
           <a href="mailto:sollywheeler@gmail.com">sollywheeler@gmail.com</a>
-          <a href="https://www.linkedin.com/in/solomon-wheeler"
-            >linkedin.com/in/solomon-wheeler</a
-          >
-          <a href="https://github.com/solomon-wheeler"
-            >github.com/solomon-wheeler</a
-          >
+          <a href="https://www.linkedin.com/in/solomon-wheeler">linkedin.com/in/solomon-wheeler</a>
+          <a href="https://github.com/solomon-wheeler">github.com/solomon-wheeler</a>
           <a href="https://solomonwheeler.co.uk">solomonwheeler.co.uk</a>
         </div>
       </div>
 
       <div class="body">
-        <!-- SUMMARY -->
-        <p class="summary">
-          Software engineer at Nomura with a first-class degree in Computer
-          Science from the University of Bath (83.7%). I have a strong interest
-          in AI and machine learning, with practical experience spanning agentic
-          AI systems, Python data engineering, and full-stack TypeScript
-          development. My undergraduate dissertation was published as a research
-          paper at the KONVENS 2025 workshop, and I enjoy applying machine
-          learning across both research and production settings.
-        </p>
+        <p class="summary">Software engineer at Nomura with a first-class degree in Computer Science from the University of Bath (83.7%). I have a strong interest in AI and machine learning, with practical experience spanning agentic AI systems, Python data engineering, and full-stack TypeScript development. My undergraduate dissertation was published as a research paper at the KONVENS 2025 workshop, and I enjoy applying machine learning across both research and production settings.</p>
 
-        <!-- EXPERIENCE -->
+
         <div class="section">
           <div class="section-label">Experience</div>
 
           <div class="entry">
             <div class="entry-main">
               <div class="entry-org">Nomura</div>
-              <div class="entry-role">
-                Software Engineer — Global Middle Office IT
-              </div>
+              <div class="entry-role">Software Engineer — Global Middle Office IT</div>
               <ul>
-                <li>
-                  I have continued full-time following a 13-month industrial
-                  placement, working within an agile IT team in the Global
-                  Middle Office (GMO).
-                </li>
-                <li>
-                  I have been building Python ETL pipelines to process and
-                  transform financial data, and developing AI-powered tooling
-                  for generating insights across large datasets.
-                </li>
-                <li>
-                  I have implemented agentic AI workflows — including ReAct and
-                  Plan &amp; Execute agents — using LangChain / LangGraph /
-                  LangSmith, with AWS Bedrock as the model provider, to automate
-                  complex business processes end-to-end.
-                </li>
-                <li>
-                  I have developed systems to compare trading positions against
-                  counterparties using vector databases, applying vector
-                  similarity to surface relevant matches across large datasets.
-                </li>
-                <li>
-                  I have continued contributing to TypeScript microservices and
-                  microfrontends within the team.
-                </li>
-                <li>
-                  I have been mentoring new joiners, including conducting PR
-                  reviews and supporting their onboarding and development within
-                  the team.
-                </li>
+                <li>I have continued full-time following a 13-month industrial placement, working within an agile IT team in the Global Middle Office (GMO).</li>
+                <li>I have been building Python ETL pipelines to process and transform financial data, and developing AI-powered tooling for generating insights across large datasets.</li>
+                <li>I have implemented agentic AI workflows — including ReAct and Plan &amp; Execute agents — using LangChain / LangGraph / LangSmith, with AWS Bedrock as the model provider, to automate complex business processes end-to-end.</li>
+                <li>I have developed systems to compare trading positions against counterparties using vector databases, applying vector similarity to surface relevant matches across large datasets.</li>
+                <li>I have continued contributing to TypeScript microservices and microfrontends within the team.</li>
+                <li>I have been mentoring new joiners, including conducting PR reviews and supporting their onboarding and development within the team.</li>
               </ul>
             </div>
             <div class="entry-date">July 2024 — Present</div>
@@ -365,26 +347,10 @@
               <div class="entry-org">Nomura</div>
               <div class="entry-role">Industrial Placement — GMO</div>
               <ul>
-                <li>
-                  I worked collaboratively as part of an agile team, liaising
-                  with users for requirements, and designing, testing and
-                  implementing these using microservices and microfrontends.
-                </li>
-                <li>
-                  I focused on a rewrite of an IPV system in TypeScript — the
-                  first system in the team to go live on Kubernetes — which
-                  allowed me to develop my skills in test-driven development and
-                  infrastructure as code, and share these with other members of
-                  the team.
-                </li>
-                <li>
-                  I delivered features end-to-end using NestJS (back-end), React
-                  (front-end), SQL with ORMs, and Jenkins/GitLab CI.
-                </li>
-                <li>
-                  I also had the opportunity to work on observability tooling
-                  and Python development.
-                </li>
+                <li>I worked collaboratively as part of an agile team, liaising with users for requirements, and designing, testing and implementing these using microservices and microfrontends.</li>
+                <li>I focused on a rewrite of an IPV system in TypeScript — the first system in the team to go live on Kubernetes — which allowed me to develop my skills in test-driven development and infrastructure as code, and share these with other members of the team.</li>
+                <li>I delivered features end-to-end using NestJS (back-end), React (front-end), SQL with ORMs, and Jenkins/GitLab CI.</li>
+                <li>I also had the opportunity to work on observability tooling and Python development.</li>
               </ul>
             </div>
             <div class="entry-date">June 2023 — July 2024</div>
@@ -395,16 +361,8 @@
               <div class="entry-org">Infinity Tuition</div>
               <div class="entry-role">Mathematics Tutor (Remote)</div>
               <ul>
-                <li>
-                  I worked with several students to help improve their
-                  mathematical skills, focusing on GCSE to A-level, playing to
-                  my strengths in explaining concepts clearly and adapting to
-                  individual learning styles.
-                </li>
-                <li>
-                  I built on skills developed as a trained peer mentor to
-                  achieve strong grade improvements across my students.
-                </li>
+                <li>I worked with several students to help improve their mathematical skills, focusing on GCSE to A-level, playing to my strengths in explaining concepts clearly and adapting to individual learning styles.</li>
+                <li>I tailored explanations and practice plans to each student, helping them make strong grade improvements.</li>
               </ul>
             </div>
             <div class="entry-date">June 2021 — Dec 2023</div>
@@ -412,28 +370,19 @@
 
           <div class="entry">
             <div class="entry-main">
-              <div class="entry-org">Leadership & Volunteering</div>
+              <div class="entry-org">Leadership &amp; Volunteering</div>
               <div class="entry-role">NCS · Catch 22 · Scouts</div>
               <ul>
-                <li>
-                  Elected chair of the NCS South East regional youth board,
-                  representing young people to the Government and BBC, and
-                  leading a team to deliver social action projects.
-                </li>
-                <li>
-                  Served as a Scout young leader, mentoring younger members and
-                  supporting programme delivery over several years.
-                </li>
-                <li>
-                  Led groups of 16-year-olds through two-week residential
-                  programmes at Catch 22, facilitating charity projects that
-                  raised over £600.
-                </li>
+                <li>Elected chair of the NCS South East regional youth board, representing young people to the Government and BBC, and leading a team to deliver social action projects.</li>
+                <li>Served as a Scout young leader, mentoring younger members and supporting programme delivery over several years.</li>
+                <li>Led groups of 16-year-olds through two-week residential programmes at Catch 22, facilitating charity projects that raised over £600.</li>
               </ul>
             </div>
             <div class="entry-date">2019 — 2022</div>
           </div>
         </div>
+
+
         <div class="section">
           <div class="section-label">Education</div>
 
@@ -444,42 +393,31 @@
                 <span class="badge">First Class Honours</span>
                 <span class="badge badge-green">Top 20 in Year</span>
               </div>
-              <div class="edu-degree">
-                B.Sc. Computer Science with Placement — 83.7% overall
-              </div>
-              <div class="edu-detail">
-                Key modules: Machine Learning (95%), Data Structures &amp;
-                Algorithms (98%), Discrete Mathematics &amp; Databases (95%),
-                Reinforcement Learning (97%), Artificial Intelligence (84%)
-              </div>
+              <div class="edu-degree">B.Sc. Computer Science with Placement — 83.7% overall</div>
+              <div class="edu-detail">Key modules: Machine Learning (95%), Data Structures &amp; Algorithms (98%), Discrete Mathematics &amp; Databases (95%), Reinforcement Learning (97%), Artificial Intelligence (84%)</div>
             </div>
             <div class="entry-date">2021 — 2025</div>
           </div>
 
           <div class="edu-entry">
             <div>
-              <div class="edu-school">The Emmbrook School</div>
-              <div class="edu-degree">
-                A-levels: Physics (A*), Mathematics (A*), Computer Science (A*)
+              <div class="edu-school">
+                The Emmbrook School
+                
               </div>
-              <div class="edu-detail">
-                GCSEs: 9, 9, 9, 9, 9, 9, 9, 8, 7, 7, A*, A
-              </div>
+              <div class="edu-degree">A-levels: Physics (A*), Mathematics (A*), Computer Science (A*)</div>
+              <div class="edu-detail">GCSEs: 9, 9, 9, 9, 9, 9, 9, 8, 7, 7, A*, A</div>
             </div>
             <div class="entry-date">2016 — 2021</div>
           </div>
         </div>
 
-        <!-- SKILLS -->
+
         <div class="section">
           <div class="section-label">Technical Skills</div>
-          <div
-            style="
-              display: grid;
-              grid-template-columns: 1fr 1fr 1fr 1fr;
-              gap: 20px;
-            "
-          >
+
+          <div class="skills-grid">
+
             <div>
               <div class="skill-group-title">Languages</div>
               <div class="skill-tags">
@@ -489,21 +427,20 @@
                 <span class="skill-tag">Java</span>
                 <span class="skill-tag">C / C#</span>
               </div>
-              <div
-                style="font-size: 10px; color: var(--light); margin-top: 5px"
-              >
-                Python, TypeScript &amp; SQL primary
-              </div>
+              <div class="skill-note">Python, TypeScript &amp; SQL primary</div>
             </div>
+
             <div>
               <div class="skill-group-title">ML &amp; AI</div>
               <div class="skill-tags">
                 <span class="skill-tag">PyTorch</span>
-                <span class="skill-tag">HuggingFace</span>
+                <span class="skill-tag">Hugging Face</span>
                 <span class="skill-tag">scikit-learn</span>
                 <span class="skill-tag">LangChain / LangGraph</span>
               </div>
+              
             </div>
+
             <div>
               <div class="skill-group-title">Web &amp; Backend</div>
               <div class="skill-tags">
@@ -511,7 +448,9 @@
                 <span class="skill-tag">NestJS</span>
                 <span class="skill-tag">Next.js</span>
               </div>
+              
             </div>
+
             <div>
               <div class="skill-group-title">Infrastructure</div>
               <div class="skill-tags">
@@ -523,58 +462,33 @@
                 <span class="skill-tag">Prometheus</span>
                 <span class="skill-tag">Grafana</span>
               </div>
+              
             </div>
           </div>
         </div>
 
-        <!-- PROJECTS -->
+
         <div class="section">
           <div class="section-label">Projects &amp; Publications</div>
+
           <div class="two-col">
+
             <div>
-              <div class="entry-role" style="margin-bottom: 6px">
-                <a
-                  href="https://aclanthology.org/2025.konvens-2.20/"
-                  style="color: var(--accent2); text-decoration: none"
-                  >LLM Chain Routing — KONVENS 2025 ↗</a
-                >
-              </div>
-              <p
-                style="font-size: 11.5px; color: var(--mid); line-height: 1.55"
-              >
-                My undergraduate dissertation, a version of which was published
-                as a research paper:
-                <em
-                  >Reducing Environmental Costs whilst Maintaining Operational
-                  Effectiveness in Large Language Models through Chain
-                  Routing</em
-                >. I developed a routing system that directs LLM queries to the
-                most cost- and energy-efficient model whilst preserving output
-                quality. Implemented in Python using HuggingFace Transformers
-                and PyTorch, and Dockerised for deployment on HPC infrastructure
-                with workloads distributed across multiple GPUs.
-              </p>
+              <div class="entry-role project-title"><a href="https://aclanthology.org/2025.konvens-2.20/">LLM Chain Routing — KONVENS 2025</a> ↗</div>
+              <p class="project-copy">My undergraduate dissertation, a version of which was published as a research paper: <em>Reducing Environmental Costs whilst Maintaining Operational Effectiveness in Large Language Models through Chain Routing</em>. I developed a routing system that directs LLM queries to the most cost- and energy-efficient model whilst preserving output quality. Implemented in Python using Hugging Face Transformers and PyTorch, and Dockerised for deployment on HPC infrastructure with workloads distributed across multiple GPUs.</p>
             </div>
+
             <div>
-              <div class="entry-role" style="margin-bottom: 6px">
-                <a
-                  href="https://www.youtube.com/watch?v=UoLNBn4MH9M"
-                  style="color: var(--accent2); text-decoration: none"
-                  >Teaching Robots to Walk — Reinforcement Learning ↗</a
-                >
-              </div>
-              <p
-                style="font-size: 11.5px; color: var(--mid); line-height: 1.55"
-              >
-                As part of a group project, we implemented five deep RL
-                algorithms (PPO, DPO, DDPG, TD3, SAC) from scratch in Python to
-                train a quadrupedal MuJoCo robot. Our agents learned to sprint
-                using emergent two-legged locomotion, significantly exceeding
-                the baseline walking objective. The project was awarded the
-                highest mark in the year.
-              </p>
+              <div class="entry-role project-title"><a href="https://www.youtube.com/watch?v=UoLNBn4MH9M">Teaching Robots to Walk — Reinforcement Learning</a> ↗</div>
+              <p class="project-copy">As part of a group project, we implemented five deep RL algorithms (PPO, DPO, DDPG, TD3, SAC) from scratch in Python to train a quadrupedal MuJoCo robot. Our agents learned to sprint using emergent two-legged locomotion, turning an open-ended locomotion topic into an ambitious, high-performing demonstration. The project was awarded the highest mark in the year.</p>
             </div>
           </div>
+        </div>
+
+
+        <div class="section">
+          <div class="section-label">References</div>
+          <p class="text-copy">Available on request.</p>
         </div>
       </div>
     </div>
